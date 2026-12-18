@@ -1,0 +1,219 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, sans-serif;
+  background-color: #f2f2f0;
+  color: #1e40af;
+  line-height: 1.6;
+}
+
+.topbar {
+  position: relative;
+  background-color: #EEEAD3;
+  border-bottom: 5px solid #051c62;
+  padding: 24px 24px 20px;
+  margin-bottom: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  gap: 0;
+}
+
+.top-nav {
+  position: absolute;
+  top: 20px;
+  right: 32px;
+  display: flex;
+  gap: 12px;
+}
+
+.top-nav a {
+  text-decoration: none;
+  color: #051c62;
+  font-size: 0.95rem;
+  font-weight: 700;
+  padding: 6px 14px;
+  border-radius: 9999px;
+  border: 1.5px solid #051c62;
+  transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
+}
+
+.top-nav a:hover {
+  background-color: #051c62;
+  color: #EEEAD3;
+  transform: translateY(-2px);
+}
+
+header {
+  margin: 0;
+  padding-bottom: 16px;
+}
+
+header h1 {
+  font-family: "Anton", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+  font-size: 6rem;
+  color: black;
+  letter-spacing: -0.08em;
+  line-height: 1.05;
+  white-space: nowrap;
+}
+
+header p {
+  font-size: 32px;
+  color: #051c62;
+  font-family: "Spectral", serif;
+  font-weight: 700;
+  margin-top: 2px;
+  font-style: light 300;
+  line-height: 1.3;
+}
+
+.photo {
+  width: auto;
+  height: 280px;
+  display: block;
+  flex-shrink: 0;
+  margin-left: -74px;
+}
+
+.wrap {
+  position: relative;
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 0 24px 48px;
+}
+
+.sitting-gif,
+.dev-img {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  height: auto;
+  display: block;
+  border-radius: 12px;
+  mix-blend-mode: multiply;
+}
+
+.sitting-gif {
+  right: calc(100% + 24px);
+  width: 300px;
+}
+
+.dev-img {
+  left: calc(100% + 24px);
+  top: 75%;
+  width: 150px;
+}
+
+section {
+  margin-bottom: 28px;
+}
+
+section h2 {
+  font-size: 1.05rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #2563eb;
+  margin-bottom: 12px;
+}
+
+section p {
+  font-size: 1.1rem;
+  font-weight: 600;
+  line-height: 1.7;
+  color: #1e3a8a;
+}
+
+.item {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 16px;
+  flex-wrap: wrap;
+  padding: 8px 12px;
+  margin: -8px -12px;
+  border-radius: 8px;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.item:hover {
+  background-color: #eae2d0;
+  transform: translateX(4px);
+}
+
+.item h3 {
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: #1e3a8a;
+}
+
+.item span {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: #1d4ed8;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.hobbies-list {
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.tag {
+  display: inline-block;
+  padding: 6px 14px;
+  background-color: #eae2d0;
+  color: #1e3a8a;
+  border-radius: 9999px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  cursor: default;
+  transition: transform 0.2s ease, background-color 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.tag:hover {
+  background-color: #1e40af;
+  color: #ffffff;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(30, 64, 175, 0.18);
+}
+
+.email,
+.github {
+  display: inline-block;
+  color: #1e3a8a;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.email:hover,
+.github:hover {
+  color: #2563eb;
+  text-decoration: underline;
+}
+
+footer {
+  margin-top: 36px;
+  padding-top: 20px;
+  border-top: 1px solid #dfd6c5;
+  font-size: 0.85rem;
+  color: #3b82f6;
+  text-align: center;
+}
